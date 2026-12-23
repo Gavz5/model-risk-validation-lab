@@ -1,0 +1,43 @@
+{
+  "seed": 2026,
+  "rows_per_population": 2000,
+  "score_psi": 0.704508319488125,
+  "synthetic": true,
+  "selected_threshold": 0.5,
+  "reference": {
+    "rows": 2000,
+    "positive_rate": 0.2095,
+    "auc": 0.7565873989906995,
+    "brier": 0.14103836629288946,
+    "ece": 0.013863170136953163,
+    "at_threshold": {
+      "threshold": 0.5,
+      "tp": 105,
+      "fp": 76,
+      "tn": 1505,
+      "fn": 314,
+      "precision": 0.580110497237569,
+      "recall": 0.25059665871121717,
+      "false_positive_rate": 0.0480708412397217,
+      "review_rate": 0.0905
+    }
+  },
+  "monitoring": {
+    "rows": 2000,
+    "positive_rate": 0.4165,
+    "auc": 0.708599120882286,
+    "brier": 0.2141001798437458,
+    "ece": 0.05919367618269642,
+    "at_threshold": {
+      "threshold": 0.5,
+      "tp": 379,
+      "fp": 244,
+      "tn": 923,
+      "fn": 454,
+      "precision": 0.608346709470305,
+      "recall": 0.4549819927971189,
+      "false_positive_rate": 0.20908311910882604,
+      "review_rate": 0.3115
+    }
+  }
+}
