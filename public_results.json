@@ -1,0 +1,94 @@
+{
+  "source": "https://www.npci.org.in/uploads/Retail_Payments_Statistics_Sep25_f79e09d07c.pdf",
+  "observations": 14,
+  "backtest_quarters": 10,
+  "input_quarters": {
+    "FY22-23 Q1": 17401.0,
+    "FY22-23 Q2": 19648.83,
+    "FY22-23 Q3": 22444.36,
+    "FY22-23 Q4": 24256.95,
+    "FY23-24 Q1": 27648.39,
+    "FY23-24 Q2": 31106.31,
+    "FY23-24 Q3": 34664.3,
+    "FY23-24 Q4": 37745.7,
+    "FY24-25 Q1": 41224.97,
+    "FY24-25 Q2": 44440.35,
+    "FY24-25 Q3": 48797.0,
+    "FY24-25 Q4": 51403.7,
+    "FY25-26 Q1": 54965.89,
+    "FY25-26 Q2": 59109.69
+  },
+  "walk_forward": [
+    {
+      "period": "FY23-24 Q1",
+      "actual_million": 27648.39,
+      "naive_million": 24256.95,
+      "trend_million": 26778.63
+    },
+    {
+      "period": "FY23-24 Q2",
+      "actual_million": 31106.31,
+      "naive_million": 27648.39,
+      "trend_million": 29952.45
+    },
+    {
+      "period": "FY23-24 Q3",
+      "actual_million": 34664.3,
+      "naive_million": 31106.31,
+      "trend_million": 33708.33
+    },
+    {
+      "period": "FY23-24 Q4",
+      "actual_million": 37745.7,
+      "naive_million": 34664.3,
+      "trend_million": 38088.98
+    },
+    {
+      "period": "FY24-25 Q1",
+      "actual_million": 41224.97,
+      "naive_million": 37745.7,
+      "trend_million": 41253.65
+    },
+    {
+      "period": "FY24-25 Q2",
+      "actual_million": 44440.35,
+      "naive_million": 41224.97,
+      "trend_million": 44544.66
+    },
+    {
+      "period": "FY24-25 Q3",
+      "actual_million": 48797.0,
+      "naive_million": 44440.35,
+      "trend_million": 47720.68
+    },
+    {
+      "period": "FY24-25 Q4",
+      "actual_million": 51403.7,
+      "naive_million": 48797.0,
+      "trend_million": 52144.32
+    },
+    {
+      "period": "FY25-26 Q1",
+      "actual_million": 54965.89,
+      "naive_million": 51403.7,
+      "trend_million": 55189.71
+    },
+    {
+      "period": "FY25-26 Q2",
+      "actual_million": 59109.69,
+      "naive_million": 54965.89,
+      "trend_million": 58447.57
+    }
+  ],
+  "metrics": {
+    "naive": {
+      "mae_million": 3485.27,
+      "rmse_million": 3517.0
+    },
+    "trend": {
+      "mae_million": 615.87,
+      "rmse_million": 729.85
+    }
+  },
+  "scope": "Aggregate UPI demand forecasting, not credit/fraud model validation; small historical holdout, no deployment claim."
+}
