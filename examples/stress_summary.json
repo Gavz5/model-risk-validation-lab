@@ -1,0 +1,164 @@
+{
+  "synthetic": true,
+  "seed": 2026,
+  "rows_per_population": 2000,
+  "resamples": 250,
+  "threshold": 0.5,
+  "illustrative_gates": {
+    "psi_review": 0.25,
+    "auc_drop_review": 0.05,
+    "brier_increase_review": 0.035,
+    "review_capacity": 0.25
+  },
+  "reference": {
+    "auc": 0.7565873989906995,
+    "brier": 0.14103836629288946,
+    "ece": 0.013863170136953163,
+    "review_rate": 0.0905
+  },
+  "scenarios": [
+    {
+      "scenario": "stable",
+      "severity": 0.0,
+      "score_psi": 0.006450405648555858,
+      "auc": 0.772850051742585,
+      "brier": 0.14016792957130755,
+      "ece": 0.014211066638026187,
+      "review_rate": 0.0795,
+      "auc_delta": 0.016262652751885542,
+      "brier_delta": -0.0008704367215819075,
+      "review_rate_delta": -0.010999999999999996,
+      "review_triggers": [],
+      "review_status": "NO_DEMO_TRIGGER",
+      "intervals": {
+        "auc_delta": {
+          "lower": -0.01549142415767228,
+          "upper": 0.050539273910409306,
+          "valid_resamples": 250,
+          "requested_resamples": 250
+        },
+        "brier_delta": {
+          "lower": -0.012859697591517245,
+          "upper": 0.01237060307959402,
+          "valid_resamples": 250,
+          "requested_resamples": 250
+        },
+        "review_rate_delta": {
+          "lower": -0.0286625,
+          "upper": 0.005887499999999994,
+          "valid_resamples": 250,
+          "requested_resamples": 250
+        }
+      }
+    },
+    {
+      "scenario": "mild",
+      "severity": 0.35,
+      "score_psi": 0.11417763637129016,
+      "auc": 0.7364942483516138,
+      "brier": 0.17511886108240127,
+      "ece": 0.02653387958265584,
+      "review_rate": 0.1555,
+      "auc_delta": -0.020093150639085677,
+      "brier_delta": 0.034080494789511806,
+      "review_rate_delta": 0.065,
+      "review_triggers": [],
+      "review_status": "NO_DEMO_TRIGGER",
+      "intervals": {
+        "auc_delta": {
+          "lower": -0.053566489044730874,
+          "upper": 0.012667195307371891,
+          "valid_resamples": 250,
+          "requested_resamples": 250
+        },
+        "brier_delta": {
+          "lower": 0.023334988855937332,
+          "upper": 0.04627978331312012,
+          "valid_resamples": 250,
+          "requested_resamples": 250
+        },
+        "review_rate_delta": {
+          "lower": 0.04422499999999999,
+          "upper": 0.08500000000000002,
+          "valid_resamples": 250,
+          "requested_resamples": 250
+        }
+      }
+    },
+    {
+      "scenario": "moderate",
+      "severity": 0.7,
+      "score_psi": 0.36071090988323473,
+      "auc": 0.7280617154389946,
+      "brier": 0.19728975180645125,
+      "ece": 0.03729174032579275,
+      "review_rate": 0.222,
+      "auc_delta": -0.028525683551704928,
+      "brier_delta": 0.05625138551356179,
+      "review_rate_delta": 0.1315,
+      "review_triggers": [
+        "SCORE_DISTRIBUTION_DRIFT",
+        "BRIER_SCORE_DEGRADATION"
+      ],
+      "review_status": "REVIEW_REQUIRED",
+      "intervals": {
+        "auc_delta": {
+          "lower": -0.06412550041838273,
+          "upper": 0.005481808862909063,
+          "valid_resamples": 250,
+          "requested_resamples": 250
+        },
+        "brier_delta": {
+          "lower": 0.04351316333789714,
+          "upper": 0.06942962806384836,
+          "valid_resamples": 250,
+          "requested_resamples": 250
+        },
+        "review_rate_delta": {
+          "lower": 0.1126125,
+          "upper": 0.15227500000000002,
+          "valid_resamples": 250,
+          "requested_resamples": 250
+        }
+      }
+    },
+    {
+      "scenario": "severe",
+      "severity": 1.0,
+      "score_psi": 0.7711677352211215,
+      "auc": 0.7267135862913097,
+      "brier": 0.2088275274435741,
+      "ece": 0.04363746754026822,
+      "review_rate": 0.324,
+      "auc_delta": -0.029873812699389823,
+      "brier_delta": 0.06778916115068465,
+      "review_rate_delta": 0.2335,
+      "review_triggers": [
+        "SCORE_DISTRIBUTION_DRIFT",
+        "BRIER_SCORE_DEGRADATION",
+        "REVIEW_CAPACITY_EXCEEDED"
+      ],
+      "review_status": "REVIEW_REQUIRED",
+      "intervals": {
+        "auc_delta": {
+          "lower": -0.061394515197116764,
+          "upper": -0.0017373748180732804,
+          "valid_resamples": 250,
+          "requested_resamples": 250
+        },
+        "brier_delta": {
+          "lower": 0.05518488578815022,
+          "upper": 0.07998302974527291,
+          "valid_resamples": 250,
+          "requested_resamples": 250
+        },
+        "review_rate_delta": {
+          "lower": 0.2105,
+          "upper": 0.2535,
+          "valid_resamples": 250,
+          "requested_resamples": 250
+        }
+      }
+    }
+  ]
+}
