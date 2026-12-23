@@ -1,5 +1,9 @@
 # Model Risk Validation Lab
 
+## Technical review (24 December 2026)
+
+The stronger four-benchmark comparison is now public: 10/10 wins over persistence, 7/10 against last increment and 6/10 against average increment. The three last-increment loss quarters, stress failures, MAE/RMSE and source-version caveats are recorded explicitly. **20 local tests passed.** Read the [technical review](docs/technical_review.md) for verified results, failure cases, reproduction steps and limitations.
+
 ## Public-data / public-reference case study (23 December 2026)
 
 A separate walk-forward validation study uses 14 quarterly UPI transaction-volume observations (million transactions) from NPCI's September 2025 statistics. FY25–26 Q2 is the sum of its July–September figures. The last 10 quarterly forecasts use only prior observations; the four-quarter linear trend has MAE 615.87 million vs 3,485.27 million for the last-quarter baseline. This is a small historical aggregate demand-forecasting experiment, not a credit/fraud model, proof of production performance, or validation of the original synthetic binary classifier.
@@ -49,6 +53,6 @@ See [model card](docs/model_card.md) for assumptions and review procedures.
 
 `python stress.py --n 2000 --resamples 250 --seed 2026 --out output` evaluates a stable reference against four independent simulated monitoring populations of increasing shift, with 95% percentile bootstrap intervals for AUC, Brier and review-rate differences.
 
-**Result:** the severe scenario produces score PSI 0.771, review rate 32.4% versus 9.05% in reference, and triggers illustrative drift, Brier-score and workload reviews. Twelve local tests passed. All data and internal review thresholds are fictional; these are not regulatory thresholds or empirical operational findings.
+**Result:** the severe scenario produces score PSI 0.771, review rate 32.4% versus 9.05% in reference, and triggers illustrative drift, Brier-score and workload reviews. See the updated test count above. All data and internal review thresholds are fictional; these are not regulatory thresholds or empirical operational findings.
 
 [Stress study and escalation runbook](docs/stress_review.md) · [Scenario comparison](examples/stress_scenarios.csv) · [Uncertainty evidence](examples/stress_summary.json)
