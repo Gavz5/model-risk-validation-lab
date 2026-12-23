@@ -36,3 +36,10 @@ Output: `validation_summary.json`, `threshold_sensitivity.csv`, `calibration.csv
 The synthetic monitoring population intentionally changes feature distributions and introduces an omitted relationship. The reference model is knowingly imperfect; metrics describe only the generated sample. PSI is a descriptive drift indicator, not evidence of causality or automatic rejection. This lab does not validate fairness, prove regulatory compliance, or confer authority to restrict accounts. Any real implementation requires representative data, documented validation, independent approval, privacy protections, escalation and human review.
 
 See [model card](docs/model_card.md) for assumptions and review procedures.
+## Drift stress testing and independent challenge
+
+`python stress.py --n 2000 --resamples 250 --seed 2026 --out output` evaluates a stable reference against four independent simulated monitoring populations of increasing shift, with 95% percentile bootstrap intervals for AUC, Brier and review-rate differences.
+
+**Result:** the severe scenario produces score PSI 0.771, review rate 32.4% versus 9.05% in reference, and triggers illustrative drift, Brier-score and workload reviews. Twelve local tests passed. All data and internal review thresholds are fictional; these are not regulatory thresholds or empirical operational findings.
+
+[Stress study and escalation runbook](docs/stress_review.md) · [Scenario comparison](examples/stress_scenarios.csv) · [Uncertainty evidence](examples/stress_summary.json)
