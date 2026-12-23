@@ -23,72 +23,709 @@
       "period": "FY23-24 Q1",
       "actual_million": 27648.39,
       "naive_million": 24256.95,
-      "trend_million": 26778.63
+      "trend_million": 26778.63,
+      "last_increment_million": 26069.54,
+      "seasonal_naive_million": 17401.0,
+      "mean_increment_million": 26542.27,
+      "absolute_error_million": {
+        "naive": 3391.44,
+        "trend": 869.76,
+        "last_increment": 1578.85,
+        "seasonal_naive": 10247.39,
+        "mean_increment": 1106.12
+      },
+      "trend_vs_benchmark": {
+        "naive": "win",
+        "last_increment": "win",
+        "seasonal_naive": "win",
+        "mean_increment": "win"
+      },
+      "best_by_absolute_error": [
+        "trend"
+      ]
     },
     {
       "period": "FY23-24 Q2",
       "actual_million": 31106.31,
       "naive_million": 27648.39,
-      "trend_million": 29952.45
+      "trend_million": 29952.45,
+      "last_increment_million": 31039.83,
+      "seasonal_naive_million": 19648.83,
+      "mean_increment_million": 30210.24,
+      "absolute_error_million": {
+        "naive": 3457.92,
+        "trend": 1153.86,
+        "last_increment": 66.48,
+        "seasonal_naive": 11457.48,
+        "mean_increment": 896.07
+      },
+      "trend_vs_benchmark": {
+        "naive": "win",
+        "last_increment": "loss",
+        "seasonal_naive": "win",
+        "mean_increment": "loss"
+      },
+      "best_by_absolute_error": [
+        "last_increment"
+      ]
     },
     {
       "period": "FY23-24 Q3",
       "actual_million": 34664.3,
       "naive_million": 31106.31,
-      "trend_million": 33708.33
+      "trend_million": 33708.33,
+      "last_increment_million": 34564.23,
+      "seasonal_naive_million": 22444.36,
+      "mean_increment_million": 33847.37,
+      "absolute_error_million": {
+        "naive": 3557.99,
+        "trend": 955.97,
+        "last_increment": 100.07,
+        "seasonal_naive": 12219.94,
+        "mean_increment": 816.93
+      },
+      "trend_vs_benchmark": {
+        "naive": "win",
+        "last_increment": "loss",
+        "seasonal_naive": "win",
+        "mean_increment": "loss"
+      },
+      "best_by_absolute_error": [
+        "last_increment"
+      ]
     },
     {
       "period": "FY23-24 Q4",
       "actual_million": 37745.7,
       "naive_million": 34664.3,
-      "trend_million": 38088.98
+      "trend_million": 38088.98,
+      "last_increment_million": 38222.29,
+      "seasonal_naive_million": 24256.95,
+      "mean_increment_million": 37541.52,
+      "absolute_error_million": {
+        "naive": 3081.4,
+        "trend": 343.28,
+        "last_increment": 476.59,
+        "seasonal_naive": 13488.75,
+        "mean_increment": 204.18
+      },
+      "trend_vs_benchmark": {
+        "naive": "win",
+        "last_increment": "win",
+        "seasonal_naive": "win",
+        "mean_increment": "loss"
+      },
+      "best_by_absolute_error": [
+        "mean_increment"
+      ]
     },
     {
       "period": "FY24-25 Q1",
       "actual_million": 41224.97,
       "naive_million": 37745.7,
-      "trend_million": 41253.65
+      "trend_million": 41253.65,
+      "last_increment_million": 40827.1,
+      "seasonal_naive_million": 27648.39,
+      "mean_increment_million": 40652.09,
+      "absolute_error_million": {
+        "naive": 3479.27,
+        "trend": 28.68,
+        "last_increment": 397.87,
+        "seasonal_naive": 13576.58,
+        "mean_increment": 572.88
+      },
+      "trend_vs_benchmark": {
+        "naive": "win",
+        "last_increment": "win",
+        "seasonal_naive": "win",
+        "mean_increment": "win"
+      },
+      "best_by_absolute_error": [
+        "trend"
+      ]
     },
     {
       "period": "FY24-25 Q2",
       "actual_million": 44440.35,
       "naive_million": 41224.97,
-      "trend_million": 44544.66
+      "trend_million": 44544.66,
+      "last_increment_million": 44704.24,
+      "seasonal_naive_million": 31106.31,
+      "mean_increment_million": 44202.97,
+      "absolute_error_million": {
+        "naive": 3215.38,
+        "trend": 104.31,
+        "last_increment": 263.89,
+        "seasonal_naive": 13334.04,
+        "mean_increment": 237.38
+      },
+      "trend_vs_benchmark": {
+        "naive": "win",
+        "last_increment": "win",
+        "seasonal_naive": "win",
+        "mean_increment": "win"
+      },
+      "best_by_absolute_error": [
+        "trend"
+      ]
     },
     {
       "period": "FY24-25 Q3",
       "actual_million": 48797.0,
       "naive_million": 44440.35,
-      "trend_million": 47720.68
+      "trend_million": 47720.68,
+      "last_increment_million": 47655.73,
+      "seasonal_naive_million": 34664.3,
+      "mean_increment_million": 47444.72,
+      "absolute_error_million": {
+        "naive": 4356.65,
+        "trend": 1076.32,
+        "last_increment": 1141.27,
+        "seasonal_naive": 14132.7,
+        "mean_increment": 1352.28
+      },
+      "trend_vs_benchmark": {
+        "naive": "win",
+        "last_increment": "win",
+        "seasonal_naive": "win",
+        "mean_increment": "win"
+      },
+      "best_by_absolute_error": [
+        "trend"
+      ]
     },
     {
       "period": "FY24-25 Q4",
       "actual_million": 51403.7,
       "naive_million": 48797.0,
-      "trend_million": 52144.32
+      "trend_million": 52144.32,
+      "last_increment_million": 53153.65,
+      "seasonal_naive_million": 37745.7,
+      "mean_increment_million": 51936.6,
+      "absolute_error_million": {
+        "naive": 2606.7,
+        "trend": 740.62,
+        "last_increment": 1749.95,
+        "seasonal_naive": 13658.0,
+        "mean_increment": 532.9
+      },
+      "trend_vs_benchmark": {
+        "naive": "win",
+        "last_increment": "win",
+        "seasonal_naive": "win",
+        "mean_increment": "loss"
+      },
+      "best_by_absolute_error": [
+        "mean_increment"
+      ]
     },
     {
       "period": "FY25-26 Q1",
       "actual_million": 54965.89,
       "naive_million": 51403.7,
-      "trend_million": 55189.71
+      "trend_million": 55189.71,
+      "last_increment_million": 54010.4,
+      "seasonal_naive_million": 41224.97,
+      "mean_increment_million": 54494.85,
+      "absolute_error_million": {
+        "naive": 3562.19,
+        "trend": 223.82,
+        "last_increment": 955.49,
+        "seasonal_naive": 13740.92,
+        "mean_increment": 471.04
+      },
+      "trend_vs_benchmark": {
+        "naive": "win",
+        "last_increment": "win",
+        "seasonal_naive": "win",
+        "mean_increment": "win"
+      },
+      "best_by_absolute_error": [
+        "trend"
+      ]
     },
     {
       "period": "FY25-26 Q2",
       "actual_million": 59109.69,
       "naive_million": 54965.89,
-      "trend_million": 58447.57
+      "trend_million": 58447.57,
+      "last_increment_million": 58528.08,
+      "seasonal_naive_million": 44440.35,
+      "mean_increment_million": 58096.3,
+      "absolute_error_million": {
+        "naive": 4143.8,
+        "trend": 662.12,
+        "last_increment": 581.61,
+        "seasonal_naive": 14669.34,
+        "mean_increment": 1013.39
+      },
+      "trend_vs_benchmark": {
+        "naive": "win",
+        "last_increment": "loss",
+        "seasonal_naive": "win",
+        "mean_increment": "win"
+      },
+      "best_by_absolute_error": [
+        "last_increment"
+      ]
     }
   ],
   "metrics": {
     "naive": {
       "mae_million": 3485.27,
-      "rmse_million": 3517.0
+      "rmse_million": 3517.0,
+      "mean_signed_error_million": -3485.27,
+      "max_absolute_error_million": 4356.65
     },
     "trend": {
       "mae_million": 615.87,
-      "rmse_million": 729.85
+      "rmse_million": 729.85,
+      "mean_signed_error_million": -327.73,
+      "max_absolute_error_million": 1153.86
+    },
+    "last_increment": {
+      "mae_million": 731.21,
+      "rmse_million": 926.19,
+      "mean_signed_error_million": -233.12,
+      "max_absolute_error_million": 1749.95
+    },
+    "seasonal_naive": {
+      "mae_million": 13052.51,
+      "rmse_million": 13114.7,
+      "mean_signed_error_million": -13052.51,
+      "max_absolute_error_million": 14669.34
+    },
+    "mean_increment": {
+      "mae_million": 720.32,
+      "rmse_million": 805.08,
+      "mean_signed_error_million": -613.74,
+      "max_absolute_error_million": 1352.28
     }
   },
-  "scope": "Aggregate UPI demand forecasting, not credit/fraud model validation; small historical holdout, no deployment claim."
+  "trend_comparison": {
+    "naive": {
+      "wins": 10,
+      "losses": 0,
+      "ties": 0,
+      "loss_periods": [],
+      "tie_periods": [],
+      "trend_mae_reduction_pct": 82.33
+    },
+    "last_increment": {
+      "wins": 7,
+      "losses": 3,
+      "ties": 0,
+      "loss_periods": [
+        "FY23-24 Q2",
+        "FY23-24 Q3",
+        "FY25-26 Q2"
+      ],
+      "tie_periods": [],
+      "trend_mae_reduction_pct": 15.77
+    },
+    "seasonal_naive": {
+      "wins": 10,
+      "losses": 0,
+      "ties": 0,
+      "loss_periods": [],
+      "tie_periods": [],
+      "trend_mae_reduction_pct": 95.28
+    },
+    "mean_increment": {
+      "wins": 6,
+      "losses": 4,
+      "ties": 0,
+      "loss_periods": [
+        "FY23-24 Q2",
+        "FY23-24 Q3",
+        "FY23-24 Q4",
+        "FY24-25 Q4"
+      ],
+      "tie_periods": [],
+      "trend_mae_reduction_pct": 14.5
+    }
+  },
+  "synthetic_stress": {
+    "flat": {
+      "synthetic_values": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "metrics": {
+        "naive": {
+          "mae_million": 0,
+          "rmse_million": 0.0,
+          "mean_signed_error_million": 0,
+          "max_absolute_error_million": 0
+        },
+        "trend": {
+          "mae_million": 0.0,
+          "rmse_million": 0.0,
+          "mean_signed_error_million": 0.0,
+          "max_absolute_error_million": 0.0
+        },
+        "last_increment": {
+          "mae_million": 0,
+          "rmse_million": 0.0,
+          "mean_signed_error_million": 0,
+          "max_absolute_error_million": 0
+        },
+        "seasonal_naive": {
+          "mae_million": 0,
+          "rmse_million": 0.0,
+          "mean_signed_error_million": 0,
+          "max_absolute_error_million": 0
+        },
+        "mean_increment": {
+          "mae_million": 0.0,
+          "rmse_million": 0.0,
+          "mean_signed_error_million": 0.0,
+          "max_absolute_error_million": 0.0
+        }
+      },
+      "trend_comparison": {
+        "naive": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 4,
+          "loss_periods": [],
+          "tie_periods": [
+            "Q5",
+            "Q6",
+            "Q7",
+            "Q8"
+          ],
+          "trend_mae_reduction_pct": null
+        },
+        "last_increment": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 4,
+          "loss_periods": [],
+          "tie_periods": [
+            "Q5",
+            "Q6",
+            "Q7",
+            "Q8"
+          ],
+          "trend_mae_reduction_pct": null
+        },
+        "seasonal_naive": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 4,
+          "loss_periods": [],
+          "tie_periods": [
+            "Q5",
+            "Q6",
+            "Q7",
+            "Q8"
+          ],
+          "trend_mae_reduction_pct": null
+        },
+        "mean_increment": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 4,
+          "loss_periods": [],
+          "tie_periods": [
+            "Q5",
+            "Q6",
+            "Q7",
+            "Q8"
+          ],
+          "trend_mae_reduction_pct": null
+        }
+      }
+    },
+    "abrupt_slowdown": {
+      "synthetic_values": [
+        100,
+        120,
+        140,
+        160,
+        180,
+        180,
+        180,
+        180
+      ],
+      "metrics": {
+        "naive": {
+          "mae_million": 5,
+          "rmse_million": 10.0,
+          "mean_signed_error_million": -5,
+          "max_absolute_error_million": 20
+        },
+        "trend": {
+          "mae_million": 12.5,
+          "rmse_million": 15.0,
+          "mean_signed_error_million": 12.5,
+          "max_absolute_error_million": 20.0
+        },
+        "last_increment": {
+          "mae_million": 5,
+          "rmse_million": 10.0,
+          "mean_signed_error_million": 5,
+          "max_absolute_error_million": 20
+        },
+        "seasonal_naive": {
+          "mae_million": 50,
+          "rmse_million": 54.77,
+          "mean_signed_error_million": -50,
+          "max_absolute_error_million": 80
+        },
+        "mean_increment": {
+          "mae_million": 12.33,
+          "rmse_million": 14.44,
+          "mean_signed_error_million": 12.33,
+          "max_absolute_error_million": 20.0
+        }
+      },
+      "trend_comparison": {
+        "naive": {
+          "wins": 1,
+          "losses": 3,
+          "ties": 0,
+          "loss_periods": [
+            "Q6",
+            "Q7",
+            "Q8"
+          ],
+          "tie_periods": [],
+          "trend_mae_reduction_pct": -150.0
+        },
+        "last_increment": {
+          "wins": 0,
+          "losses": 2,
+          "ties": 2,
+          "loss_periods": [
+            "Q7",
+            "Q8"
+          ],
+          "tie_periods": [
+            "Q5",
+            "Q6"
+          ],
+          "trend_mae_reduction_pct": -150.0
+        },
+        "seasonal_naive": {
+          "wins": 4,
+          "losses": 0,
+          "ties": 0,
+          "loss_periods": [],
+          "tie_periods": [],
+          "trend_mae_reduction_pct": 75.0
+        },
+        "mean_increment": {
+          "wins": 1,
+          "losses": 1,
+          "ties": 2,
+          "loss_periods": [
+            "Q7"
+          ],
+          "tie_periods": [
+            "Q5",
+            "Q6"
+          ],
+          "trend_mae_reduction_pct": -1.38
+        }
+      }
+    },
+    "seasonal": {
+      "synthetic_values": [
+        100,
+        160,
+        100,
+        60,
+        100,
+        160,
+        100,
+        60
+      ],
+      "metrics": {
+        "naive": {
+          "mae_million": 50,
+          "rmse_million": 50.99,
+          "mean_signed_error_million": 0,
+          "max_absolute_error_million": 60
+        },
+        "trend": {
+          "mae_million": 75.0,
+          "rmse_million": 79.69,
+          "mean_signed_error_million": 0.0,
+          "max_absolute_error_million": 110.0
+        },
+        "last_increment": {
+          "mae_million": 60,
+          "rmse_million": 73.48,
+          "mean_signed_error_million": 0,
+          "max_absolute_error_million": 120
+        },
+        "seasonal_naive": {
+          "mae_million": 0,
+          "rmse_million": 0.0,
+          "mean_signed_error_million": 0,
+          "max_absolute_error_million": 0
+        },
+        "mean_increment": {
+          "mae_million": 56.33,
+          "rmse_million": 57.51,
+          "mean_signed_error_million": -0.33,
+          "max_absolute_error_million": 72.0
+        }
+      },
+      "trend_comparison": {
+        "naive": {
+          "wins": 0,
+          "losses": 2,
+          "ties": 2,
+          "loss_periods": [
+            "Q6",
+            "Q8"
+          ],
+          "tie_periods": [
+            "Q5",
+            "Q7"
+          ],
+          "trend_mae_reduction_pct": -50.0
+        },
+        "last_increment": {
+          "wins": 2,
+          "losses": 2,
+          "ties": 0,
+          "loss_periods": [
+            "Q6",
+            "Q8"
+          ],
+          "tie_periods": [],
+          "trend_mae_reduction_pct": -25.0
+        },
+        "seasonal_naive": {
+          "wins": 0,
+          "losses": 4,
+          "ties": 0,
+          "loss_periods": [
+            "Q5",
+            "Q6",
+            "Q7",
+            "Q8"
+          ],
+          "tie_periods": [],
+          "trend_mae_reduction_pct": null
+        },
+        "mean_increment": {
+          "wins": 2,
+          "losses": 2,
+          "ties": 0,
+          "loss_periods": [
+            "Q6",
+            "Q8"
+          ],
+          "tie_periods": [],
+          "trend_mae_reduction_pct": -33.14
+        }
+      }
+    },
+    "declining": {
+      "synthetic_values": [
+        200,
+        190,
+        180,
+        170,
+        160,
+        150,
+        140,
+        130
+      ],
+      "metrics": {
+        "naive": {
+          "mae_million": 10,
+          "rmse_million": 10.0,
+          "mean_signed_error_million": 10,
+          "max_absolute_error_million": 10
+        },
+        "trend": {
+          "mae_million": 0.0,
+          "rmse_million": 0.0,
+          "mean_signed_error_million": 0.0,
+          "max_absolute_error_million": 0.0
+        },
+        "last_increment": {
+          "mae_million": 0,
+          "rmse_million": 0.0,
+          "mean_signed_error_million": 0,
+          "max_absolute_error_million": 0
+        },
+        "seasonal_naive": {
+          "mae_million": 40,
+          "rmse_million": 40.0,
+          "mean_signed_error_million": 40,
+          "max_absolute_error_million": 40
+        },
+        "mean_increment": {
+          "mae_million": 0.0,
+          "rmse_million": 0.0,
+          "mean_signed_error_million": 0.0,
+          "max_absolute_error_million": 0.0
+        }
+      },
+      "trend_comparison": {
+        "naive": {
+          "wins": 4,
+          "losses": 0,
+          "ties": 0,
+          "loss_periods": [],
+          "tie_periods": [],
+          "trend_mae_reduction_pct": 100.0
+        },
+        "last_increment": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 4,
+          "loss_periods": [],
+          "tie_periods": [
+            "Q5",
+            "Q6",
+            "Q7",
+            "Q8"
+          ],
+          "trend_mae_reduction_pct": null
+        },
+        "seasonal_naive": {
+          "wins": 4,
+          "losses": 0,
+          "ties": 0,
+          "loss_periods": [],
+          "tie_periods": [],
+          "trend_mae_reduction_pct": 100.0
+        },
+        "mean_increment": {
+          "wins": 0,
+          "losses": 0,
+          "ties": 4,
+          "loss_periods": [],
+          "tie_periods": [
+            "Q5",
+            "Q6",
+            "Q7",
+            "Q8"
+          ],
+          "trend_mae_reduction_pct": null
+        }
+      }
+    }
+  },
+  "source_check": {
+    "original_source_reopened": false,
+    "first_13_corroborated_by": "https://www.npci.org.in/uploads/Retail_Payments_Statistics_July25_a2a68deb79.pdf",
+    "last_quarter_total_corroborated_by": "https://www.npci.org.in/uploads/RETAIL_PAYMENTS_STATISTICS_06_03_26_906aaea80b.pdf",
+    "note": "Later published table contains differing or incomplete historic entries; no silent replacement. Frozen original sample retained. Not a real-time vintage backtest."
+  },
+  "scope": "Aggregate UPI demand forecasting, not credit/fraud model validation; small historical holdout, no deployment claim. No forecast uncertainty calibrated on 10 observations."
 }
