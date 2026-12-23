@@ -1,8 +1,17 @@
 # Model Risk Validation Lab
 
+## Public-data / public-reference case study (23 December 2026)
+
+A separate walk-forward validation study uses 14 quarterly UPI transaction-volume observations (million transactions) from NPCI's September 2025 statistics. FY25–26 Q2 is the sum of its July–September figures. The last 10 quarterly forecasts use only prior observations; the four-quarter linear trend has MAE 615.87 million vs 3,485.27 million for the last-quarter baseline. This is a small historical aggregate demand-forecasting experiment, not a credit/fraud model, proof of production performance, or validation of the original synthetic binary classifier.
+
+Reproduce: `python public_study.py`; verify: `python -m unittest discover -v`. Inspect the [published result](public_results.json) and [runner](public_study.py). 
+**Source:** [National Payments Corporation of India, Retail Payments Statistics, September 2025](https://www.npci.org.in/uploads/Retail_Payments_Statistics_Sep25_f79e09d07c.pdf), UPI row, volume columns in millions. Selected aggregate numeric observations, not customer or bank-level records. Published historical figures only; no affiliation or endorsement implied.
+
+
+
 An independent risk-analytics portfolio case study for **model monitoring, AI governance, fraud analytics and model validation**. The goal is to assess a fixed fictional alert-scoring model when the incoming population changes—not to claim a production model or decide on real customers.
 
-All inputs, labels and scores are generated from a documented synthetic process. There is no training on external data and no personal or financial information. Scores are only applied to hypothetical review triage with human oversight.
+The original alert-model inputs, labels and scores are generated from a documented synthetic process. The separate public-data forecasting study uses aggregate UPI volumes and no individual-level information. Scores are only applied to hypothetical review triage with human oversight.
 
 ## What is measured
 - ROC-AUC (rank statistic with tie handling); distinguishes ranking quality from a particular decision threshold.
