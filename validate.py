@@ -70,7 +70,7 @@ def hist(scores):
 
 
 def psi(ref,current,epsilon=.5):
-    if not ref or not current or epsilon<=0: raise ValueError("Nonempty samples and positive smoothing required")
+    if not ref or not current or not math.isfinite(epsilon) or epsilon<=0: raise ValueError("Nonempty samples and positive smoothing required")
     r,c=hist(ref),hist(current)
     rp=[(x+epsilon)/(len(ref)+epsilon*BINS) for x in r]
     cp=[(x+epsilon)/(len(current)+epsilon*BINS) for x in c]
